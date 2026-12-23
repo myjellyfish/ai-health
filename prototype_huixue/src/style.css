@@ -223,7 +223,7 @@ button {
 .greeting {
   margin: 0 0 2px;
   color: var(--ink);
-  font-size: 28px;
+  font-size: 25px;
   font-weight: 700;
   letter-spacing: 0.02em;
 }
